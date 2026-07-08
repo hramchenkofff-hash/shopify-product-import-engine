@@ -1,10 +1,29 @@
 import os
 import secrets
+from pathlib import Path
 from urllib import parse
 
 
 # Run:
 # python shopify_oauth_start.py
+
+ENV_PATH = Path(__file__).resolve().parent / ".env"
+
+
+def load_env_file(path=ENV_PATH):
+    if not path.exists():
+        return
+
+    for raw_line in path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+
+        name, value = line.split("=", 1)
+        name = name.strip()
+        value = value.strip().strip('"').strip("'")
+        if name:
+            os.environ.setdefault(name, value)
 
 
 def get_required_env(name):
@@ -21,6 +40,8 @@ def normalize_shop_domain(value):
 
 
 def main():
+    load_env_file()
+
     client_id = get_required_env("SHOPIFY_CLIENT_ID")
     scopes = get_required_env("SHOPIFY_SCOPES")
     redirect_uri = get_required_env("SHOPIFY_REDIRECT_URI")

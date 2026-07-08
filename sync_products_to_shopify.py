@@ -13,7 +13,26 @@ RESULTS_PATH = os.path.join(BASE_DIR, "shopify_import_results.json")
 SHOPIFY_API_VERSION = "2026-07"
 
 
+def print_missing_token_message():
+    print("Shopify access token not found.", file=sys.stderr)
+    print("To authorize this application, start the callback server:", file=sys.stderr)
+    print("python shopify_oauth_server.py", file=sys.stderr)
+    print("Then, in another terminal, run:", file=sys.stderr)
+    print("python shopify_oauth_start.py", file=sys.stderr)
+    print(
+        "After successful authorization a shopify_token.json file will be "
+        "created automatically.",
+        file=sys.stderr,
+    )
+    print("Then run:", file=sys.stderr)
+    print("python sync_products_to_shopify.py --dry-run", file=sys.stderr)
+
+
 def load_token():
+    if not os.path.exists(TOKEN_PATH):
+        print_missing_token_message()
+        sys.exit(1)
+
     with open(TOKEN_PATH, "r", encoding="utf-8") as file:
         token_data = json.load(file)
 
@@ -504,6 +523,12 @@ def print_summary(results, attempted):
 
 
 def main():
+    if not os.path.exists(TOKEN_PATH) and not any(
+        arg in {"-h", "--help"} for arg in sys.argv[1:]
+    ):
+        print_missing_token_message()
+        sys.exit(1)
+
     args = parse_args()
     token_data = load_token()
     products = load_products()

@@ -19,7 +19,24 @@ from urllib import parse, request
 
 HOST = "localhost"
 PORT = 8000
+ENV_PATH = Path(__file__).resolve().parent / ".env"
 TOKEN_PATH = Path(__file__).resolve().parent / "shopify_token.json"
+
+
+def load_env_file(path=ENV_PATH):
+    if not path.exists():
+        return
+
+    for raw_line in path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+
+        name, value = line.split("=", 1)
+        name = name.strip()
+        value = value.strip().strip('"').strip("'")
+        if name:
+            os.environ.setdefault(name, value)
 
 
 def get_required_env(name):
@@ -137,6 +154,8 @@ class ShopifyOAuthHandler(BaseHTTPRequestHandler):
 
 
 def main():
+    load_env_file()
+
     server = HTTPServer((HOST, PORT), ShopifyOAuthHandler)
     print(f"Shopify OAuth callback server listening on http://{HOST}:{PORT}")
     print("Callback path: /callback")
