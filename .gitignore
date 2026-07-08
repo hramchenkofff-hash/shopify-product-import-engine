@@ -1,0 +1,16 @@
+.env
+*.env
+shopify_token.json
+generated_products.json
+generated_products.csv
+shopify_import_results.json
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+.DS_Store

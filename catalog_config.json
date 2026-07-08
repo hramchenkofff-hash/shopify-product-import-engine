@@ -1,0 +1,162 @@
+{
+  "store_name": "Packora",
+  "currency": "USD",
+  "categories": {
+    "Cups & Drinkware": [
+      "Hot Cups",
+      "Cold Cups",
+      "Lids",
+      "Cup Sleeves",
+      "Cup Carriers",
+      "Straws",
+      "Stirrers"
+    ],
+    "Food Containers": [
+      "Take Out Containers",
+      "Clamshell Containers",
+      "Meal Prep Containers",
+      "Deli Containers",
+      "Soup Containers",
+      "Salad Containers",
+      "Portion Cups",
+      "Sauce Cups",
+      "Bento Boxes",
+      "Sushi Containers"
+    ],
+    "Plates, Bowls & Trays": [
+      "Plates",
+      "Bowls",
+      "Serving Trays",
+      "Platters",
+      "Food Boats",
+      "Food Cones"
+    ],
+    "Cutlery & Napkins": [
+      "Forks",
+      "Knives",
+      "Spoons",
+      "Cutlery Sets",
+      "Chopsticks",
+      "Napkins",
+      "Wet Wipes"
+    ],
+    "Bags & Packaging": [
+      "Paper Bags",
+      "Plastic Bags",
+      "Delivery Bags",
+      "Bakery Bags",
+      "Produce Bags",
+      "Vacuum Bags",
+      "Wrapping Paper",
+      "Foil",
+      "Plastic Wrap"
+    ],
+    "Bakery Packaging": [
+      "Cake Boxes",
+      "Pastry Boxes",
+      "Donut Boxes",
+      "Cookie Boxes",
+      "Bread Bags",
+      "Cupcake Containers",
+      "Muffin Containers"
+    ],
+    "Pizza Packaging": [
+      "Pizza Boxes",
+      "Pizza Trays",
+      "Pizza Liners",
+      "Pizza Savers"
+    ],
+    "Catering Supplies": [
+      "Catering Trays",
+      "Catering Boxes",
+      "Steam Table Pans",
+      "Serving Utensils",
+      "Buffet Supplies"
+    ],
+    "Restaurant Essentials": [
+      "Gloves",
+      "Hair Nets",
+      "Aprons",
+      "Cleaning",
+      "Trash Bags",
+      "Paper Towels"
+    ]
+  },
+  "collections": [
+    "Best Sellers",
+    "New Arrivals",
+    "Eco Friendly",
+    "Compostable",
+    "Recyclable",
+    "Microwave Safe",
+    "Freezer Safe",
+    "Leak Resistant",
+    "Tamper Evident",
+    "Restaurant Favorites",
+    "Coffee Shop Favorites",
+    "Bakery Favorites",
+    "Catering Favorites",
+    "Grab & Go",
+    "Meal Prep",
+    "Food Delivery",
+    "Sale",
+    "Bulk Discounts"
+  ],
+  "vendors": [
+    "Karat",
+    "EcoChoice",
+    "Dart",
+    "Solo",
+    "Sabert",
+    "Genpak",
+    "Pactiv",
+    "Fabri-Kal",
+    "Eco-Products",
+    "PacknWood",
+    "World Centric",
+    "BioPak"
+  ],
+  "materials": [
+    "Paper",
+    "Plastic",
+    "PET",
+    "PP",
+    "PLA",
+    "Bagasse",
+    "Sugarcane",
+    "Bamboo",
+    "Palm Leaf",
+    "Wood",
+    "Aluminum"
+  ],
+  "features": [
+    "Microwave Safe",
+    "Freezer Safe",
+    "Leak Proof",
+    "Compostable",
+    "Biodegradable",
+    "Recyclable",
+    "Reusable",
+    "Tamper Evident",
+    "Stackable",
+    "Heavy Duty"
+  ],
+  "colors": [
+    "White",
+    "Black",
+    "Clear",
+    "Kraft",
+    "Natural",
+    "Green"
+  ],
+  "capacities": [
+    "2 oz",
+    "4 oz",
+    "8 oz",
+    "12 oz",
+    "16 oz",
+    "20 oz",
+    "24 oz",
+    "32 oz"
+  ]
+}
